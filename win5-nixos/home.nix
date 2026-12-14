@@ -109,8 +109,8 @@ in
   # install OpenWinControls AppImage (there's no nixpkg yet)
   home.file."Applications/OpenWinControls-x86_64.AppImage" = {
     source = pkgs.fetchurl {
-      url = "https://github.com/OpenWinControls/OpenWinControls/releases/download/20261003140338/OpenWinControls-x86_64.AppImage";
-      sha256 = "094fd27df8d5270e9cd422517cfbb142d5dcfda869c72e6cf5fe85b08781dca4";
+      url = "https://github.com/OpenWinControls/OpenWinControls/releases/download/20261022080547/OpenWinControls-x86_64.AppImage";
+      sha256 = "sha256:1c16915949df3bfcc1226f523113279b2ce7de88915b96f853b0aaae82862b50";
     };
 
     executable = true;
