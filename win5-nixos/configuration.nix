@@ -296,6 +296,7 @@
     PROTON_USE_NTSYNC        = "1";
     PROTON_ENABLE_AMD_AGS    = "1";
     PROTON_ENABLE_NVAPI      = "1";
+    PROTON_FSR4_UPGRADE      = "1"; # ProtonGE 10.4+ only
     STEAM_MULTIPLE_XWAYLANDS = "1";
     PROTON_ENABLE_WAYLAND    = "1"; # Proton games will silently fail in Plasma Wayland without this one
 
@@ -394,7 +395,7 @@
     yad
 
     supersonic
-    openmw
+    openmw arx-libertatis
 
     # Create an FHS environment using the command `fhs`, enabling the execution of non-NixOS packages in NixOS!
     (let base = pkgs.appimageTools.defaultFhsEnvArgs; in
