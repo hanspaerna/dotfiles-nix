@@ -1,8 +1,8 @@
 version: 0012af9b
 tdp:
   qam:
-    tdp: 45
-    boost: default
+    tdp: 55
+    boost: false
     fan:
       mode: default
       manual_edge:
@@ -25,13 +25,28 @@ tdp:
         st100: default
   amd_energy:
     enable_error: default
+    mode:
+      mode: auto
+      manual:
+        cpu_pref: balance_power
+        cpu_min_freq: min
+        cpu_boost: enabled
+    gpu_freq:
+      mode: auto
+      upper:
+        frequency: 2900
+      range:
+        min: 600
+        max: 2900
+      manual:
+        frequency: 1700
   smu:
-    energy_policy: default
+    energy_policy: performance
     std:
-      fast_limit: 45
-      slow_limit: 45
-      skin_limit: 45
-      stapm_limit: 45
+      fast_limit: 55
+      slow_limit: 55
+      skin_limit: 55
+      stapm_limit: 55
     adv:
       temp_target: 90
       slow_time: default
